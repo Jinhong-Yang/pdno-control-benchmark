@@ -1,48 +1,62 @@
-# PDNO Control Benchmark — version 1.2.0
+# PDNO Control Benchmark: Diagnostic Experiments and Reproduction Package (v1.4.0)
 
-[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24841467-blue)](https://doi.org/10.5281/zenodo.24841467) [All versions on Zenodo](https://doi.org/10.5281/zenodo.23083471)
+[![Version DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24841467-blue)](https://doi.org/10.5281/zenodo.24841467) [![All versions](https://img.shields.io/badge/all_versions-Zenodo-blue)](https://doi.org/10.5281/zenodo.23083471)
 
-## Current software release
+This tag contains the scientific source and configurations used in the corresponding release. The matching software ZIP also supplies fixed model weights, input arrays and outcome records. Download and extract the complete ZIP to run the examples below. The release asset and the source files in this tag use the same paths.
 
-[PDNO Control Benchmark v1.4.0](https://github.com/Jinhong-Yang/pdno-control-benchmark/releases/tag/v1.4.0) provides the diagnostic experiments, fixed synthetic inputs, selected checkpoints and compact numerical records. The release assets contain the complete reproduction package and its SHA-256 checksum. The [versioned Zenodo record](https://doi.org/10.5281/zenodo.24841467) contains the same files. The [tagged source](https://github.com/Jinhong-Yang/pdno-control-benchmark/tree/v1.4.0) provides the code accompanying these assets.
+Complete ZIP SHA-256: `697581cff520889dc5184607b18238eb2964af0f74826d481b5b504637d9dd95`. Versioned releases: [https://github.com/Jinhong-Yang/pdno-control-benchmark/releases/tag/v1.4.0](https://github.com/Jinhong-Yang/pdno-control-benchmark/releases/tag/v1.4.0).
 
-## Earlier software and results
+Four levels of reproduction are available.
 
-Code and recorded evidence accompanying **Candidate Design, Not Predictor Accuracy, Limits Neural-Operator Control in a PDE Benchmark**, by **Hyojin Park and Jinhong Yang**. The manuscript is a submission draft, not an accepted publication.
+1. File integrity. Check every distributed file against its SHA-256 digest.
+2. Reanalysis of saved arrays. Recompute costs, paired intervals and timing summaries from the published observations and outcomes.
+3. Checkpoint replay. Apply the selected models to fixed inputs and check their actions and episode costs.
+4. Retraining. Fit models from the distributed training and validation queries using the documented allocations and seeds.
 
-This version preserves the v1.1.0 source and evidence lineage and adds follow-up control experiments and saved-array analyses for candidate design (X1), instrumented timing stages and latency distributions (X2), and observer/operator error diagnostics with a saved CUDA gate replay (X3). These results do not constitute a new independent test or fresh training campaign.
+This release and its [version DOI](https://doi.org/10.5281/zenodo.24841467) describe the same software. For joins to older releases, `data/reproduction/parent_identifiers.csv` pairs each renamed heat parent with the SHA-256 of its original UTF-8 identifier. Each public key denotes the same scenario, role and index throughout the release. The six independent confirmation inputs retain their original bytes.
 
-## Findings and scope
+The benchmark compares candidate-based neural-operator control and projected modal feedback under delayed, partial observations of forced Burgers and nonnegative heat systems. Episode costs accumulate tracking, effort, action-change and state-limit terms over the complete simulated episode. All inputs are synthetic.
 
-- X1 reports candidate-design and feedback-selection outcomes for the audited 128-scenario matched populations, plus the full Burgers baseline anchor. See `runs/followup_v120/results/X1_ANALYSIS.csv` and its JSON receipt for the exact estimates and intervals.
-- X2 stage shares use the sum of ten separately synchronized measured stages as denominator. No separate total profiled-request duration was recorded. The strict `request latency > 2 × row median` statistic is a secondary-mode proxy, not proof of a physical mode. The branch/trunk share gives a fixed-instrumented-budget ideal deletion bound, not a causal deployment p99 bound.
-- X3 observed, propagated, and total errors are separate diagnostics; they are not additive variance components, and their ratios do not establish causality. The saved CUDA replay checks reproduction of gate values, not new model performance.
+## Reproduction
 
-## Source and binary evidence
+Run the commands below from this folder using Python 3.11 or later. The saved-result calculation requires NumPy. The simulation and fitting commands also use SciPy, PyTorch, Numba and threadpoolctl. The numerical suite uses pytest and OSQP. Full fitting uses the specified NVIDIA H200 and a compatible CUDA build of PyTorch.
 
-The source repository is [Jinhong-Yang/pdno-control-benchmark](https://github.com/Jinhong-Yang/pdno-control-benchmark). The v1.2.0 DOI `https://doi.org/10.5281/zenodo.23105442` is reserved; its publication status must be checked at the DOI record. See `release_v1_2_0/CORE_ARCHIVE_SCOPE.md` and `EVIDENCE_MANIFEST.json` for the archive scope, exact hashes, and external dependencies.
+The observed interpreter and package versions are in `records/environment/h200.json` for the Linux GPU runs and `records/environment/cpu.json` for the Windows CPU runs. The GPU record also includes the installed driver, PyTorch CUDA version and device memory in MiB. A null package version means that package was absent from that interpreter.
 
-New v1.2.0 raw NPZ payloads are distributed separately as GitHub evidence ZIPs. The eleven v1.1.0 evidence ZIPs remain external dependencies at the [v1.1.0 release](https://github.com/Jinhong-Yang/pdno-control-benchmark/releases/tag/v1.1.0); v1.2.0 does not duplicate them. Verify downloaded files and extracted members against the versioned manifests before use. The manuscript and IEEE template are maintained in a separate submission package and are not part of the software archive.
+| Command | Calculation |
+|---|---|
+| `python reproduce.py verify` | Compare all distributed files to the SHA-256 manifest. |
+| `python reproduce.py mechanisms` | Recalculate the heat-factor regression and its clustered interval, the independent reaction--diffusion predictions, the heat feasibility counts, and the noiseless state-estimation checks from the saved numerical arrays. |
+| `python reproduce.py confirmation-design` | Verify the executed and portable policy fingerprints, all runtime dependencies, and the six fixed confirmation populations. |
+| `python reproduce.py confirmation heat ../heat_confirmation` | Evaluate the supplied frozen policies on heat in a separate output directory. The Burgers configuration uses the designated H200. Add `--stratum locked_nominal` for the nominal population only. |
+| `python reproduce.py confirmation-finite ../heat_confirmation` | Evaluate the continuous-control and common-terminal candidate arms on the three heat populations. The default is three CPU workers. |
+| `python reproduce.py confirmation-summary ../heat_confirmation` | Aggregate a completed evaluation after placing both systems' outputs and the three finite-control populations in this directory. Recalculate the nominal family and the two external strata. |
+| `python reproduce.py saved-confirmation` | Recompute the nominal family, shift and stress contrasts, standalone test, arm costs and gap-closure estimates from the executed endpoints. |
+| `python reproduce.py reanalysis --output costs.json` | Recalculate 731 paired cost contrasts from saved per-scenario data, including fixed- and jointly resampled feedback denominators. |
+| `python reproduce.py numerics` | Check paired inference, population construction, control endpoints and finite-terminal heat dynamics. |
+| `python reproduce.py checkpoint` | Run the supplied factorized heat checkpoint on two fixed held-out scenarios at ten candidates and an eight-step horizon. Verify all applied actions, component costs and total costs under both the short score and a privileged continuation. |
+| `python scripts/paired_contrast.py` | Recompute the two primary-population P minus true-state reference contrasts from 384 paired scenarios per system and check both types of interval. |
+| `python reproduce.py training-smoke ../pde_fit_smoke` | Run the short CPU fitting cases to exercise teacher-cost conversion and the achieved gradient-ratio calculations. |
+| `python reproduce.py train ../pde_fits --group normalized` | Train the original-observer models on the normalized candidate-score targets with the archived training and validation queries. |
+| `python reproduce.py train ../pde_fits --group balanced` | Train the per-batch gradient-balanced models and retain the achieved physical-to-data ratios. |
+| `python reproduce.py gradients` | Recalculate the achieved weighted physical-to-field gradient norm ratios from all published per-update traces. |
+| `python reproduce.py burgers-checkpoints` | Replay two H200-trained Burgers models on the first 32 fixed development scenarios and compare all 200 decisions, component costs and episode totals to the archived data. |
+| `python reproduce.py request-inputs` | Verify the compact request inputs for 64 fixed development scenarios and four observation times per system. |
+| `python reproduce.py low-viscosity` | Recalculate fixed-action excess costs and candidate agreement from the three-grid Burgers records at the two lower viscosities. |
+| `python reproduce.py low-viscosity-repeat ../pde_spatial` | Repeat the low-viscosity CPU experiment from the fixed shift initial fields and three fitted models, then verify the saved costs and rankings. |
+| `python reproduce.py timing 23 1 ../timing` | Run a new complete-request measurement in a fresh process on an idle H200 using the fixed observations. Seed 23 compares full and deduplicated candidates. Seeds 11 and 37 evaluate the fitted-seed variation. Session indices run from 1 to 3. |
+| `python reproduce.py saved-timing` | Recompute p50, p99, candidate counts and returned-command differences on CPU from the archived individual requests, including the original fitted-seed timing traces. |
 
-The source archive contains code, configurations, tests, compact summaries, and provenance records. It excludes raw NPZ payloads, `.git`, virtual environments, caches, logs, state files, and `WORK_ORDER.md`. The separate Zenodo core distribution consists of the source ZIP, evidence manifest, checksum list, and scope guide. A local archive build is not evidence of publication or successful download verification.
+## Scientific records
 
-Download the current `EVIDENCE_MANIFEST.json` from the v1.2.0 release assets. The top-level file with that name inside the source tree is the retained v1.1.0 dependency manifest; it does not index new payloads. The new member-level index is `runs/followup_v120/PAYLOAD_INDEX.json`. The external v1.2.0 manifest additionally records the exact final source-archive hash and commit.
+The files cited by the supplement, including the primary checkpoint records, data for the post-hoc paired analysis, session latency and paired error vectors, are indexed in `COMPANION_DIGESTS.json`. Their historical source versions are identified in `data/reproduction/README.md`.
 
-## Quick start
+The fixed observer tensors, selected model tensors, training and validation queries, population inputs and development feedback denominators are listed in `INPUT_DIGESTS.json`. Each selected model retains its original file digest and a digest over all tensor names, shapes, types and values. The model metadata are limited to scientific scalar fields. Per-parent numerical records preserve source-array digests. Their seed groups and paired resampling seeds are in `records/paired_comparisons/comparisons.json`.
 
-Use Python 3.11 in a fresh environment. On Windows, use a short root such as `D:\pdno-v1.2.0` because preserved historical paths are long.
+The control kernels, filters and experimental programs are under `runs/horizon_and_estimation`. The archived candidate evaluator is under `runs/candidate_evaluation`, the baseline scoring and sampling code is under `runs/controlled_evaluation`, and the operator and physical solvers are under `runs/operator_models`. Translated paths and the source used for execution have separate SHA-256 entries in `SOURCE_DIGESTS.json`.
 
-```text
-python -m venv .venv
-# Activate .venv using your operating system's usual command.
-python -m pip install -e ".[dev,gpu]"
-python -m pytest -q
-```
+`STUDY_RECORDS.json` indexes the per-scenario and per-condition records. `records/independent_design/lineage.json` links the originally sealed programs and tensor checkpoints to the public filenames. All six confirmation scenario arrays retain the bytes produced by the original generator. The portable policy and population manifest have their own digests because they refer to the distributed code and checkpoints.
 
-The historical `gpu` extra declares PyTorch; CPU-only PyTorch is sufficient for CPU checks. Consult `REPRODUCE.md` for evidence retrieval, saved-array analyses, and the optional CUDA gate replay. Recomputing archived summaries does not repeat training, closed-loop evaluation, or timing measurements.
+The complete time histories from the development trajectories are omitted for size. Their original file digests accompany the initial fields and exogenous inputs. Replaying a released test population evaluates the supplied controller on those known scenarios. The original evaluation and the two-system held-out study are archived separately at [Zenodo v1.2.0](https://doi.org/10.5281/zenodo.23105442) and [Zenodo v1.3.0](https://doi.org/10.5281/zenodo.24745456).
 
-## Citation and license
-
-Use `CITATION.cff` for software citation metadata. Apache-2.0 applies to the original code and supplied authored assets; dependencies retain their own licenses. See `LICENSE` and `NOTICE`.
-
-This work was supported by National IT Industry Promotion Agency(NIPA) grant funded by the Korea government(MSIT) (Development of Adaptive Physics-aware Synthetic Data Generation Technology, No.RS-2026-25621689).
+Apache License 2.0. See `LICENSE` and `NOTICE`.

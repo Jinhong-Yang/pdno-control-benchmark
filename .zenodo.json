@@ -1,28 +1,33 @@
 {
-  "title": "PDNO Control Benchmark: Source Code and Reproducibility Metadata (v1.2.0)",
+  "title": "PDNO Control Benchmark: Diagnostic Experiments and Reproduction Package (v1.4.0)",
   "upload_type": "software",
-  "description": "Source code and reproducibility metadata accompanying the submission draft Candidate Design, Not Predictor Accuracy, Limits Neural-Operator Control in a PDE Benchmark, by Hyojin Park and Jinhong Yang. Version 1.2.0 adds candidate-design control experiments, saved timing-stage analyses and observer/operator error diagnostics. It preserves the primary evaluation and historical evidence. The Zenodo core contains the source ZIP, evidence manifest, checksum list and scope guide. Large raw outcomes, synthetic trajectories, checkpoints and timing arrays are provided through versioned GitHub releases; the eleven v1.1.0 evidence archives remain explicit external dependencies. CPU arithmetic reconstruction and GPU experimentation have separately documented scopes. IEEE templates, manuscript sources and author portraits are excluded from this software archive. The manuscript is not an accepted publication. Funding: National IT Industry Promotion Agency (NIPA), Korea government (MSIT), Development of Adaptive Physics-aware Synthetic Data Generation Technology, No. RS-2026-25621689.",
+  "version": "1.4.0",
+  "description": "<p>Code, configurations, fixed evaluation inputs, selected checkpoints and compact numerical records for a controlled diagnostic study of candidate-based neural-operator control of forced Burgers and nonnegative heat systems, with a reference-forecast transfer test on a reaction–diffusion system. The release covers the predictor × candidate-density × score factorial, continuation and steady-input scoring, matched-observer and sensor-only state-estimation comparisons, error interventions, continuous and move-blocked control, constraint-feasibility programs, spatial refinement, fresh-process request timing with latency-coupled simulations, and two sets of newly generated confirmation scenarios. The reproduction guide distinguishes file-integrity checks, reanalysis of saved arrays, checkpoint replay, and retraining. Full space–time trajectories are omitted for size. Their checksums are retained.</p><p>This work was supported by the National IT Industry Promotion Agency (NIPA), funded by the Korea government (MSIT), grants RS-2026-25621689 and RS-2026-25621708.</p>",
   "creators": [
     {
       "name": "Park, Hyojin",
-      "affiliation": "Gyeongnam Intelligence Innovation Center (GIIC), Kyungnam University, Republic of Korea"
+      "affiliation": "Gyeongnam Intelligence Innovation Center (GIIC), Kyungnam University, 7, Gyeongnamdaehak-ro, Masanhappo-gu, Changwon 51767, Republic of Korea",
+      "orcid": "0009-0002-2387-8994"
+    },
+    {
+      "name": "Yoo, Nam-Hyun",
+      "affiliation": "Department of Computer Engineering, Kyungnam University, 7, Gyeongnamdaehak-ro, Masanhappo-gu, Changwon 51767, Republic of Korea",
+      "orcid": "0000-0003-2161-9251"
     },
     {
       "name": "Yang, Jinhong",
-      "affiliation": "Department of Medical Information Technology, Inje University, Republic of Korea"
+      "affiliation": "Department of Medical Information Technology, Inje University, Gimhae 50834, Republic of Korea",
+      "orcid": "0000-0002-7756-0263"
     }
   ],
-  "version": "1.2.0",
-  "access_right": "open",
   "license": "Apache-2.0",
+  "access_right": "open",
   "keywords": [
     "neural operators",
     "PDE control",
-    "negative results",
-    "tail latency",
-    "Burgers equation",
-    "heat equation",
-    "reproducibility"
+    "predictive control",
+    "state estimation",
+    "benchmark"
   ],
   "related_identifiers": [
     {
@@ -30,5 +35,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-05"
 }

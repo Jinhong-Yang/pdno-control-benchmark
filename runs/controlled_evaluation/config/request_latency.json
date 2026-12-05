@@ -1,0 +1,13 @@
+{
+  "sessions": 3,
+  "requests": 5000,
+  "warmup_extra": 200,
+  "order_seed": 2026120109,
+  "session_budget_hours": 1.5,
+  "representative_model_seed": 23,
+  "boundary": "Host causal observation through B0nominal, candidate construction, H2D, predictor/reference forecast, fullforecastD2H, canonicalNumPyscore,argmin,projection,finitecheck,andoutputarraywrite. CachedLQRgains/modelsetup excluded after all256replayrowswarmup. B0 only has observation-to-action operations. No learned initial-state truth input. RStrue is privileged offline diagnostic.",
+  "sessions_rule": "SeparatePythonprocesses, fixedsinglethreadsettings, no concurrentGPUwork, randomizedconditionorder. Continuous1Hz GPUtelemetry; clocks/powerobservednotadministrativelylocked. Freshhardware/Linuxresults distinctfrom archivedWindows5080timings.",
+  "tail_rule": "p99.9basedon5000requests(about5tailobservations); report allsessions and rawtrace, no asymptotic realtimedeadline guarantee.",
+  "slow_fraction": "10msrequestthreshold is descriptive only; not inferredcause or proof of bimodality.",
+  "deadline_assumption": "Dimensionless outerDeltaT.02 mappedto20ms onlyfor latency-injected simulation; not physical deployment evidence."
+}

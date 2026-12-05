@@ -1,0 +1,442 @@
+{
+  "LICENSE": {
+    "executed_sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+    "source_sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  },
+  "NOTICE": {
+    "executed_sha256": "ed8c600b01af4bc2dd2d7efc0770ec9bd655c4ad742f0fba082f2494ff454c57",
+    "source_sha256": "ed8c600b01af4bc2dd2d7efc0770ec9bd655c4ad742f0fba082f2494ff454c57"
+  },
+  "runs/candidate_evaluation/config/candidate_conditions.json": {
+    "executed_sha256": "e275613e82d0acecd21631c3e90b7b54e160e3b67521ab8b19a6ab67c9a161c7",
+    "source_sha256": "2c3fa07f49a519bc98ca2d1493b1ef1284831063ca4095affbd8686959c5d563"
+  },
+  "runs/candidate_evaluation/scripts/candidate_replay.py": {
+    "executed_sha256": "de77653c38d32a4c175ff5928998789abc5c30f2be3d47c3f0d035b31599c8d8",
+    "source_sha256": "651c0acad3b95cd5a1d98888af97dd72110575e373abf75ce20a31be9608c247"
+  },
+  "runs/candidate_evaluation/src/candidate_control/__init__.py": {
+    "executed_sha256": "4a3abf26c68e5171fa0830637d55fff8f88b57d8aa1ba9b681457fe354b30021",
+    "source_sha256": "cd7b82a1fb63bdc9c42473c59fe2afdb722f92345a3232716c327b0b2568ca04"
+  },
+  "runs/candidate_evaluation/src/candidate_control/design.py": {
+    "executed_sha256": "dde4a579999b10d5ef85a57de5b65161524544d16fcfff57b6d7e1d9f52d1ea8",
+    "source_sha256": "82e40ba17bfa484c5858cef809694287bc89ccce6d5e1c9c4ca1d0af5c90de7f"
+  },
+  "runs/candidate_evaluation/src/candidate_control/solvers.py": {
+    "executed_sha256": "c604f8aa0980c73d72962648518400e54c2eff970a1660804d8d9d84611b0e46",
+    "source_sha256": "bf1cca571fb6b447ed56e25800bb93ff074fc7ebf5f89a44e9977e3f67f19b5c"
+  },
+  "runs/controlled_evaluation/config/control_protocol.json": {
+    "executed_sha256": "eaede4b0704fe12b4a6992d1bbf07bb6cde00168b4dc921617888060ce3296dd",
+    "source_sha256": "e33e9119b57a30aae68e69f3d09e1614e96d654a90c2aaddc908ad15dc92b3bd"
+  },
+  "runs/controlled_evaluation/config/heldout_execution.json": {
+    "executed_sha256": "b3f217b0bc2b213bf7e7e3a94b0387a29f88fcdfda9428bec0f8b3940b64c8ee",
+    "source_sha256": "ae19d2d32ea34bbd25166e5e7796b3f3fe1a8c14e4a3144db55150f88a60f54c"
+  },
+  "runs/controlled_evaluation/config/physics_weights.json": {
+    "executed_sha256": "fb3feb71dd959876728235cf824ee9603a92e1e48e82322c589c52b305a1e40d",
+    "source_sha256": "f8aeace91d8b3f672c620bec15a03987a3beb7f15f2bca6e94e8dbbf90428ae7"
+  },
+  "runs/controlled_evaluation/config/request_latency.json": {
+    "executed_sha256": "28aaf107c848bc695f38673971336788116fe5d29c54175d7be94b747adf4cf7",
+    "source_sha256": "b4826fefa50f862306a33f28f0a073ccbd6bc20c2b658fcefc76813ba1142614"
+  },
+  "runs/controlled_evaluation/evidence/heldout_policy.json": {
+    "executed_sha256": "3bdb6cfa674d260a844cb2e81836f1cfeaefc56061507296fedab471ac977018",
+    "source_sha256": "3193b981a2e9b38c182694d5c6273abba3e9f157885e0f83a203d0797670fa41"
+  },
+  "runs/controlled_evaluation/scripts/common_snapshots.py": {
+    "executed_sha256": "e4d1422701302d0011d8f932c527b10e2c391032c1a4b7027849a436b8717fd8",
+    "source_sha256": "0a67a4972983063602885b1d3e673b0e8a2e619ba5e358da25227d0e3e7db971"
+  },
+  "runs/controlled_evaluation/scripts/evaluation_v2.py": {
+    "executed_sha256": "e112d698dc560ceec573f8eb8216fc967e7f23933ea2d7f35018712c79394004",
+    "source_sha256": "09c37c21c0cd314dc6a889c8d85e331ea07dccda8bbc3330cf97ab2c270c24e6"
+  },
+  "runs/controlled_evaluation/scripts/latency_session.py": {
+    "executed_sha256": "8047ecf2ae9a17b0704523feb77830dcdf125988d772d026978ccd63326241a5",
+    "source_sha256": "a09c2398cdbe9a4989cf26919744e9df4c8011672197da4c9202663bed70b7df"
+  },
+  "runs/controlled_evaluation/scripts/sample_heldout_inputs.py": {
+    "executed_sha256": "a01d6c08912f5da936047a5a9462519c32c41c80031abcd979e64bb6e3a559d4",
+    "source_sha256": "54011ff7dc1eb47e6df26bd2052316c20910e000a8f22b375f038f2ffacd0fc8"
+  },
+  "runs/controlled_evaluation/src/batch_objective.py": {
+    "executed_sha256": "ef45aedcd0b588d735cac1cfebc2f8b9a401c2f3d465d2bfa2457c41cba0a7c4",
+    "source_sha256": "27a46d4bd65a2e3b08b8847084956f1164aab62f05e28629fd7c556c83b0b0dc"
+  },
+  "runs/controlled_evaluation/src/candidate_objectives.py": {
+    "executed_sha256": "c82e80adc570c45fc838822fbe9d3125e9258eeb8f190d9ffbe43a7394ce2ef8",
+    "source_sha256": "c82e80adc570c45fc838822fbe9d3125e9258eeb8f190d9ffbe43a7394ce2ef8"
+  },
+  "runs/controlled_evaluation/src/cpu_forecast_fp64.py": {
+    "executed_sha256": "67d1fc2fe962bc21fa9c54578b26a006549a54c520d7f9344f972bfa088ee1a1",
+    "source_sha256": "f28183fda74d1588b3cb607185b3d6f69607e93dcf220b7198ce0b15de32d750"
+  },
+  "runs/controlled_evaluation/src/cpu_plant.py": {
+    "executed_sha256": "08a59a952986083db923f63667b049f2212ccadb4f8e28140a40326d6f6accef",
+    "source_sha256": "08a59a952986083db923f63667b049f2212ccadb4f8e28140a40326d6f6accef"
+  },
+  "runs/controlled_evaluation/src/gradient_tools.py": {
+    "executed_sha256": "8c3bbb3f141480d55a5a2165251548f0ceba53cf3fb0d8c13a543650e9d94a72",
+    "source_sha256": "8c3bbb3f141480d55a5a2165251548f0ceba53cf3fb0d8c13a543650e9d94a72"
+  },
+  "runs/controlled_evaluation/src/heat_linear.py": {
+    "executed_sha256": "db6cee1f0a6308fd203af41609b9bce3cc988972240ac098b67c4084280cfda2",
+    "source_sha256": "db6cee1f0a6308fd203af41609b9bce3cc988972240ac098b67c4084280cfda2"
+  },
+  "runs/controlled_evaluation/src/latency_plant.py": {
+    "executed_sha256": "5fc3c0178f0f2a08e92b09c0d5fbe5d2503b496345449dbff31b19429a89a4cb",
+    "source_sha256": "b97d1a1abb789aaf619f85a58d8f6fd2f60d0119c9eed1c1b145bc8312044c48"
+  },
+  "runs/controlled_evaluation/src/physics_objective_training.py": {
+    "executed_sha256": "072cbf151a051c698ca87a6e8dedf5510e09fae9244928a6746a2d8e6910573f",
+    "source_sha256": "afcf6cd9445f2531658bdb96d9f9d815ab40ea2d51d63339604a4363724c6c7e"
+  },
+  "runs/controlled_evaluation/src/tuned_linear.py": {
+    "executed_sha256": "2878822ad4581f428d3a770f2b0aecf2fbcfb7e64c6066aeaf2fe56a78dd7bd1",
+    "source_sha256": "7c15ae10e21040470b75102abc02e615cdb907b5dcb4d6e5c9b3a276e943e5e4"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_burgers_continuation.py": {
+    "executed_sha256": "c77b9a8b2437389643ce1254a2f8c119df99c2ca1f762f63407109bfe14d2c2b",
+    "source_sha256": "1fc070718a8a7df44a362f2e017c360f5dc573078988107df8c618fd103f577f"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_burgers_factors.py": {
+    "executed_sha256": "02e05a185300c9991264ce9c2e6f0d0cf9e212e4cea6722ba2e1970bb0d27668",
+    "source_sha256": "4f95324f9f250aa89bc20970fb1f17d40c10fd97ba5e777f00b0714ad39553ea"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_command_periods.py": {
+    "executed_sha256": "2956bf665a754a4cc528539cc48e53353c82234cab0ef1b5eab5b42c807e95db",
+    "source_sha256": "45616b0ffa89aeebbb699004755e9676ef0deac7adf53262cdc90539fcd63e72"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_confirmation.py": {
+    "executed_sha256": "20bea9c9aeb458c4ae4de1ec3e9ce60cc658275b41f21ffe9c395b80a903d353",
+    "source_sha256": "652ad1ca13aca67f816f193bce15c93398ae381107187b628fc4cebd21345004"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_dose.py": {
+    "executed_sha256": "83483c87298318d19a5625e74a613aa34ab67d14ae9eaaa5812296a7fa267646",
+    "source_sha256": "bad713a0f0b70250abe4d03819a5efdbfad699dc9eb27433d1e6a71ae5fb3064"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_heat_development.py": {
+    "executed_sha256": "a2238d1a3e3940b5fa9675e4fa4d80ebc08cd81d786ccc57f18e8955125822d5",
+    "source_sha256": "a2238d1a3e3940b5fa9675e4fa4d80ebc08cd81d786ccc57f18e8955125822d5"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_heat_factors.py": {
+    "executed_sha256": "728304690ba853f4e9018afe5d1d35dcbc656f19d09248cfedfb0339aa18bf60",
+    "source_sha256": "728304690ba853f4e9018afe5d1d35dcbc656f19d09248cfedfb0339aa18bf60"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_matched_fits.py": {
+    "executed_sha256": "731f80f6895cb594e9e34709b802db44b96bfb1474ecb6f1aebbc8b5c35713a5",
+    "source_sha256": "eb283f56b8ecc88198da718aeb0ee42d63fbcc2c8d598f98877c5dd2f9cdfaab"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_observer_control.py": {
+    "executed_sha256": "6a68146198fff5ca2ecd7143ce26bafc4d59cdd400de4bd5444bb00c54411b48",
+    "source_sha256": "1af65ac45369d1d9dc3a4a4966b15b1eaace9b74c9f50204a6e8fe91e21d337d"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_reaction.py": {
+    "executed_sha256": "1b4dec2ac4e0ae9ff248539a5c9b64699a86eb52f9c4dcbbff2656a65b1887f1",
+    "source_sha256": "1b4dec2ac4e0ae9ff248539a5c9b64699a86eb52f9c4dcbbff2656a65b1887f1"
+  },
+  "runs/horizon_and_estimation/scripts/analyze_request_timing.py": {
+    "executed_sha256": "0920100cd8bcc18ee51800152490a9bac81aab5b863ff713e8f850fdc45f6849",
+    "source_sha256": "5cce32e917aa79a9bcfbcbb8a449e995ec4277fa99b9b198cf6b7db3e2d5582d"
+  },
+  "runs/horizon_and_estimation/scripts/audit_gradient_traces.py": {
+    "executed_sha256": "566c9e552afd5a4463779e0c70fb63b23b99fe5766e90ed03bd94fdd019a6336",
+    "source_sha256": "566c9e552afd5a4463779e0c70fb63b23b99fe5766e90ed03bd94fdd019a6336"
+  },
+  "runs/horizon_and_estimation/scripts/burgers_bound_study.py": {
+    "executed_sha256": "76e981e205f6eacb0757d375e797654200f45496f62fe8224f71f3d8ca20ede8",
+    "source_sha256": "e06f579b21501a5d2c812ab76485f616edaf0dc77b683e5dba4655fc8672c077"
+  },
+  "runs/horizon_and_estimation/scripts/burgers_continuation.py": {
+    "executed_sha256": "f07f7cd6a43ef24fa361790eba4cc49c4b2ddeb5466335aab5e05e4ce229cf3b",
+    "source_sha256": "5af3400c0521a657b977f14733ac8f6b576fd6d64bfe3755490c5cd997420730"
+  },
+  "runs/horizon_and_estimation/scripts/burgers_error_dose.py": {
+    "executed_sha256": "b61ab023b9991fc273e00daabf60986f068ec7d14594601a67695f309bebcf6a",
+    "source_sha256": "ec0a590f12337a47051ccd4afba5872865c599607bb7ab7a4c6e67de2cce44a1"
+  },
+  "runs/horizon_and_estimation/scripts/burgers_factors.py": {
+    "executed_sha256": "88bdb2350919573887edaf4f432f70af5ade2f292ad25e6a94559329c0f369a2",
+    "source_sha256": "88bdb2350919573887edaf4f432f70af5ade2f292ad25e6a94559329c0f369a2"
+  },
+  "runs/horizon_and_estimation/scripts/burgers_model_policy.py": {
+    "executed_sha256": "9844313e68938b7bd681019bb779390cec42655d8ba0f3ac43bbd0386f647c97",
+    "source_sha256": "9844313e68938b7bd681019bb779390cec42655d8ba0f3ac43bbd0386f647c97"
+  },
+  "runs/horizon_and_estimation/scripts/burgers_moves.py": {
+    "executed_sha256": "e5e50644162d8520721bb8d08e384cb4b9b83960090fbf83176e738b5f603ef1",
+    "source_sha256": "6352cb51ac5e7f8c5726ad8f97a7df57665bdb750b48040ba8e8ca4cbdd1be5a"
+  },
+  "runs/horizon_and_estimation/scripts/check_low_viscosity_feedback.py": {
+    "executed_sha256": "83ae7b386634e6fbef2d0aec7f771473ae58e2e069b23f182b503b90b64d1f3d",
+    "source_sha256": "902ef12bf995ee81cdbc77c8a54f828ac00e88992922e611624087cd339f515c"
+  },
+  "runs/horizon_and_estimation/scripts/checkpoint_replay_probe.py": {
+    "executed_sha256": "440e20a9f8b0d8c412bf430966ee32a96a54f7e3ef86039fa59593395781f375",
+    "source_sha256": "362042b636d729b1cd1605e065ca0c96915f1b5c88cf9f84160ae7ff7d1a83b4"
+  },
+  "runs/horizon_and_estimation/scripts/confirmation_design.py": {
+    "executed_sha256": "a4a4713434f2e6502187b30fbf99fc61446221511809425eab91bc12c8b12ee9",
+    "source_sha256": "72d435212e101ac65dca65ee1c464649141c325f9aae524b391737c00139ae0c"
+  },
+  "runs/horizon_and_estimation/scripts/evaluate_confirmation.py": {
+    "executed_sha256": "f42dfb561e5654d0e7b96d59d47341169fc9f3605257b846308c196688de3d35",
+    "source_sha256": "f42dfb561e5654d0e7b96d59d47341169fc9f3605257b846308c196688de3d35"
+  },
+  "runs/horizon_and_estimation/scripts/finite_heat_mpc.py": {
+    "executed_sha256": "2edf51b9ce6ccd317c5703a15a411017340f1f3f05f3a3ff6e6ca8baf20c3637",
+    "source_sha256": "2edf51b9ce6ccd317c5703a15a411017340f1f3f05f3a3ff6e6ca8baf20c3637"
+  },
+  "runs/horizon_and_estimation/scripts/fitted_policy_development.py": {
+    "executed_sha256": "546976b85656ada14787e550d5c09c8d8d49bf79cd50992dfe9623fb27f8540b",
+    "source_sha256": "7182475bf7149c141cc4d1f1a73ec9793754fde728820d7ac91770da5e76c402"
+  },
+  "runs/horizon_and_estimation/scripts/fixed_request_snapshots.py": {
+    "executed_sha256": "525600f04e168c557514d270d19250d7497dcc911915551053a33f09f57a9c38",
+    "source_sha256": "525600f04e168c557514d270d19250d7497dcc911915551053a33f09f57a9c38"
+  },
+  "runs/horizon_and_estimation/scripts/generate_confirmation_inputs.py": {
+    "executed_sha256": "12e2257a419aedd6895581773930b5bb854f5a265dda9a929225952fbe00bf1d",
+    "source_sha256": "f0c990899b9f8574adc71f5aff8f9f3838ee19574be64a67f407209ace6d7688"
+  },
+  "runs/horizon_and_estimation/scripts/heat_bound_controls.py": {
+    "executed_sha256": "909aefe12e4041695a6af0ffb7b0519e5af3f94e018ec3ff2bcbf3b578244a7f",
+    "source_sha256": "fd28a54bc96b813c1dcf3a29622ab82c1ae629d10d020919e888b5054d55be01"
+  },
+  "runs/horizon_and_estimation/scripts/heat_control_policy.py": {
+    "executed_sha256": "0362a127406b3e5db33e69f1a12fdbcef28588772000262c9a2ece1f0f0d20ba",
+    "source_sha256": "0362a127406b3e5db33e69f1a12fdbcef28588772000262c9a2ece1f0f0d20ba"
+  },
+  "runs/horizon_and_estimation/scripts/heat_error_dose.py": {
+    "executed_sha256": "039e1bcef63342700e998cdf5d68b1100d1377d33a52bf36a5e8236efe093561",
+    "source_sha256": "dfa11704593722906da7dbffa220e0d2babfb6b155745b103b18d93f8036390e"
+  },
+  "runs/horizon_and_estimation/scripts/heat_factors.py": {
+    "executed_sha256": "d99f0aec1f737e0232661262554a2f2b7446791ddb1e1cfb563e84a7f104ae08",
+    "source_sha256": "ba39505bd29254ef4ff1ca427aed055e7253957b913ba194249ac0ef67b33bb2"
+  },
+  "runs/horizon_and_estimation/scripts/heat_rollout.py": {
+    "executed_sha256": "380a5b8983846d1e8e36192f7a6c9e9795b084d9bac563d0a62e0d15109b3f34",
+    "source_sha256": "380a5b8983846d1e8e36192f7a6c9e9795b084d9bac563d0a62e0d15109b3f34"
+  },
+  "runs/horizon_and_estimation/scripts/heat_short_forecasts.py": {
+    "executed_sha256": "544a9d113b650e236af562ecd7934e62cb95463d13d495869e75a74cc67f11c3",
+    "source_sha256": "544a9d113b650e236af562ecd7934e62cb95463d13d495869e75a74cc67f11c3"
+  },
+  "runs/horizon_and_estimation/scripts/heldout_observer.py": {
+    "executed_sha256": "1b87c44254c11af782059b4520173fba858782e0661873758704aa797d0b669b",
+    "source_sha256": "9b053fdcf5d0be30b9bb6802aaa1b4207e4682af2263c6db175451dc23f1a141"
+  },
+  "runs/horizon_and_estimation/scripts/low_viscosity_resolution.py": {
+    "executed_sha256": "97bf79b0f1aec93b1651dbe38a54bd28db82ae9cd4e4e3bf6aa383a2069235fe",
+    "source_sha256": "a9f898b2be8d5e41a19861b607f3f782a07f02be87b38c644a7fb1e6fe731fc6"
+  },
+  "runs/horizon_and_estimation/scripts/modal_estimator.py": {
+    "executed_sha256": "0d3a1d4bea07f65e43017753f670ee27b41f99a027ea0fc5355484cc359f8e9b",
+    "source_sha256": "0d3a1d4bea07f65e43017753f670ee27b41f99a027ea0fc5355484cc359f8e9b"
+  },
+  "runs/horizon_and_estimation/scripts/near_bound_heat.py": {
+    "executed_sha256": "db6c4f9d0db0c57d369d52a1bda906bc7f26dc96748560b362bbf74d36173842",
+    "source_sha256": "aec31a1f2964fdc6f242f7deb5864f557f020de4f5476d2b851beec3ec7fa08a"
+  },
+  "runs/horizon_and_estimation/scripts/online_heat_filter.py": {
+    "executed_sha256": "5d2235e184be1a742aa96e7c6c7ac0a9f61c214d225565b9ba3b10cc4d246f5b",
+    "source_sha256": "1953a0b4436fff6fb47f61816904c3c1f05702df31e41d7c52d77ced7d0514dd"
+  },
+  "runs/horizon_and_estimation/scripts/paired_costs.py": {
+    "executed_sha256": "88d1ac57791b8e7d64ea15dee90c603a4cf03e5d3744212d0c697a85682c1ff1",
+    "source_sha256": "88d1ac57791b8e7d64ea15dee90c603a4cf03e5d3744212d0c697a85682c1ff1"
+  },
+  "runs/horizon_and_estimation/scripts/reaction_study.py": {
+    "executed_sha256": "a4f432c409db3281057ff819519cb1c7a5a1175a644c62b1591fd5f6c75476ed",
+    "source_sha256": "a4f432c409db3281057ff819519cb1c7a5a1175a644c62b1591fd5f6c75476ed"
+  },
+  "runs/horizon_and_estimation/scripts/reaction_system.py": {
+    "executed_sha256": "512cd3cff8dd6aa3fb41673091fcbf7d132a0515531bf64660eda203faae25be",
+    "source_sha256": "512cd3cff8dd6aa3fb41673091fcbf7d132a0515531bf64660eda203faae25be"
+  },
+  "runs/horizon_and_estimation/scripts/request_timing.py": {
+    "executed_sha256": "19604f7e1dcdf443dec648baae29d9cd443aa4f7e644431c070565bae65a0af2",
+    "source_sha256": "4819bb8342aebefab4a18df5d063368eb338b27124208aa200121c03bbc08d21"
+  },
+  "runs/horizon_and_estimation/scripts/resample_heldout.py": {
+    "executed_sha256": "2995d8756d0c79d226f67c89ba82004d0035fa26174825caabf93f6e8021f667",
+    "source_sha256": "91fe4acb689964781f3ac833dc788635dc2168217dce1bb3a51db09b37782ca5"
+  },
+  "runs/horizon_and_estimation/scripts/run_available_burgers_costs.py": {
+    "executed_sha256": "2863bf1458923178bb67612f973107487b77fe0df2d0fa728b1c84e789d82a3e",
+    "source_sha256": "2863bf1458923178bb67612f973107487b77fe0df2d0fa728b1c84e789d82a3e"
+  },
+  "runs/horizon_and_estimation/scripts/run_burgers_fit_controls_cpu.py": {
+    "executed_sha256": "e62931c0c7d9333fbc94eac109b680fee9c1a5c33e616ad6ed025281cc8869a7",
+    "source_sha256": "520c7a70c9caf77a8229023ef6086838762e432f203b98bef824b14616970566"
+  },
+  "runs/horizon_and_estimation/scripts/run_finite_heat_mpc.py": {
+    "executed_sha256": "a6a8f75de0c62416b6ad56811b1315c1f08b37176a7a7099ca0007355ccd8889",
+    "source_sha256": "e0159972ce01214a2ce2b04e31ffbc300b4e20541287d51b00e725aba159608b"
+  },
+  "runs/horizon_and_estimation/scripts/run_heat.py": {
+    "executed_sha256": "f71dbad7d142c5016ab337783b7a8d72268bf8dff913e7ea595a87be3741f82b",
+    "source_sha256": "306c9cccb7b06e76536336bd264217c9305605da795ebb03576a2ab9c5390e8a"
+  },
+  "runs/horizon_and_estimation/scripts/run_low_viscosity_controls_cpu.py": {
+    "executed_sha256": "289ea4d1bbdc306aaccae264f12076f33f3abb679077fbb1c515e9e2fa412707",
+    "source_sha256": "0aa2122e0c3850db44369f10f5a151967429e05472d3d252e0e87c83e60de0db"
+  },
+  "runs/horizon_and_estimation/scripts/select_burgers_development.py": {
+    "executed_sha256": "2463c57c1f2572f64bb8ba859cdfa7fce2045c82ea331421e7f3a842bc20a2ad",
+    "source_sha256": "79ff2813e26b80bd98c1988edebd49da60bbc6b013b2bf3ac002eb713aeb53d3"
+  },
+  "runs/horizon_and_estimation/scripts/short_command_periods.py": {
+    "executed_sha256": "160ebcd66eef8a0fe1d1e13af76a09d828c5860297c5976781a17c0190f989e2",
+    "source_sha256": "656beba1bc7f42b5986dbe57870d91a4eff381ce896dfdd95e1531b6a7df6915"
+  },
+  "runs/horizon_and_estimation/scripts/thermal_optimum.py": {
+    "executed_sha256": "21e3f8edcb67ea8a12d9335981ea2c9e11352eb70bf4001cc35d081d79fc9b38",
+    "source_sha256": "21e3f8edcb67ea8a12d9335981ea2c9e11352eb70bf4001cc35d081d79fc9b38"
+  },
+  "runs/horizon_and_estimation/scripts/train_control_models.py": {
+    "executed_sha256": "9eb6e8bc396174c14623ad225bfd1fc46dedb1eea2e2a45dcd9629a0cba6927d",
+    "source_sha256": "b57e60c77497baf8dc2d8459ccc6c1a0520fd469e1d9441cbfc87a5ffcff7b0a"
+  },
+  "runs/horizon_and_estimation/scripts/tune_modal_filter.py": {
+    "executed_sha256": "ef7ba87d050e9ded31b91bf495c134c4e376529335555d3fb9f4857db2a04b52",
+    "source_sha256": "ef7ba87d050e9ded31b91bf495c134c4e376529335555d3fb9f4857db2a04b52"
+  },
+  "runs/horizon_and_estimation/tests/test_confirmation_contract.py": {
+    "executed_sha256": "dda9d1313b1a9b75748244da21a4bc78e1f5371ec77d6ec55bd33aa6dbbaf17d",
+    "source_sha256": "07d9a1454d91d63fbe19f03c22e166c1a83f3f14f4a95e5f58ae5e6428f9d431"
+  },
+  "runs/horizon_and_estimation/tests/test_heat_contracts.py": {
+    "executed_sha256": "3da8bf65a201f08598fcca98df4eeca9d4b7262efe3c60cb493e4ded69ac39fa",
+    "source_sha256": "3da8bf65a201f08598fcca98df4eeca9d4b7262efe3c60cb493e4ded69ac39fa"
+  },
+  "runs/operator_models/src/pdno/__init__.py": {
+    "executed_sha256": "fd7c4d219a38b9a673328c63b8ff98659a187741f77800b9f5da2ab7dc885df4",
+    "source_sha256": "fd7c4d219a38b9a673328c63b8ff98659a187741f77800b9f5da2ab7dc885df4"
+  },
+  "runs/operator_models/src/pdno/controllers/actions.py": {
+    "executed_sha256": "d5719d6bea32646377b14a434e1543114f58a7c5d4605d645251a1ff7f0a1085",
+    "source_sha256": "d5719d6bea32646377b14a434e1543114f58a7c5d4605d645251a1ff7f0a1085"
+  },
+  "runs/operator_models/src/pdno/controllers/candidate_reference.py": {
+    "executed_sha256": "16012b5b5c69ed7a48311c27aa0218825911f0585e9c3b565b2d2f8a58a056dd",
+    "source_sha256": "4197fd237436cea5f5aec9fcd9fef4b6d70861c1503d6cc1aab158696d9e5538"
+  },
+  "runs/operator_models/src/pdno/controllers/candidate_reference_cuda.py": {
+    "executed_sha256": "cc21f131411783e1cff232f92bd46c703ae67aac6177539c345397b2d5ea6d2e",
+    "source_sha256": "7612acdda69752ab56ddb541846296eb46d9407a45bd0a34133360621b249740"
+  },
+  "runs/operator_models/src/pdno/controllers/linear.py": {
+    "executed_sha256": "643e090f107f09d5532176773d9a5c50b9c062ace1bed49911ea1c87c0602ad1",
+    "source_sha256": "643e090f107f09d5532176773d9a5c50b9c062ace1bed49911ea1c87c0602ad1"
+  },
+  "runs/operator_models/src/pdno/controllers/objectives.py": {
+    "executed_sha256": "313ebd60bc2b873fbf25bc530c88077cded936f825cf1d9cfb5f73bd1418958e",
+    "source_sha256": "313ebd60bc2b873fbf25bc530c88077cded936f825cf1d9cfb5f73bd1418958e"
+  },
+  "runs/operator_models/src/pdno/controllers/rom.py": {
+    "executed_sha256": "dd058ac5f31e3934c62c242b01d1b37c23e56d9e894ba0d785732e6c770396e1",
+    "source_sha256": "dd058ac5f31e3934c62c242b01d1b37c23e56d9e894ba0d785732e6c770396e1"
+  },
+  "runs/operator_models/src/pdno/data/audit_generated.py": {
+    "executed_sha256": "162ec8cc81e52428fa4575c21a4972189e1136392f0c4a11d038f33123c974a3",
+    "source_sha256": "162ec8cc81e52428fa4575c21a4972189e1136392f0c4a11d038f33123c974a3"
+  },
+  "runs/operator_models/src/pdno/data/audit_teacher.py": {
+    "executed_sha256": "7134dc0b83d738ab830f6aad488450e4d4d4afae8e33a7a2e410b02bfd7a7cce",
+    "source_sha256": "7134dc0b83d738ab830f6aad488450e4d4d4afae8e33a7a2e410b02bfd7a7cce"
+  },
+  "runs/operator_models/src/pdno/data/causal.py": {
+    "executed_sha256": "9cd1512c4c50428ec7f82f4d43a5790f5665cc3ed1f5d054fc759909141ee6dd",
+    "source_sha256": "9cd1512c4c50428ec7f82f4d43a5790f5665cc3ed1f5d054fc759909141ee6dd"
+  },
+  "runs/operator_models/src/pdno/data/generate.py": {
+    "executed_sha256": "fa05f889c3b6d424862313b69c49a90f14e36cee51a73f837400faa0e4fedb49",
+    "source_sha256": "fa05f889c3b6d424862313b69c49a90f14e36cee51a73f837400faa0e4fedb49"
+  },
+  "runs/operator_models/src/pdno/data/manifests.py": {
+    "executed_sha256": "3de644322c676fce0486dd484ba9edf8edf2df43f12a3de3f9a680691f0531c5",
+    "source_sha256": "3de644322c676fce0486dd484ba9edf8edf2df43f12a3de3f9a680691f0531c5"
+  },
+  "runs/operator_models/src/pdno/data/nonnegative_heat.py": {
+    "executed_sha256": "163ec7146769d125d4fbdc53adc97b3ad97668530ac103574130fdb17ef6b5bf",
+    "source_sha256": "0ff2e27be1c9f153fcff47a51817c4d7de095205573a2ad5cc1f7882205bbad2"
+  },
+  "runs/operator_models/src/pdno/data/splits.py": {
+    "executed_sha256": "2afcb9f83caa30caccb0d6f3d496ba2b2c5c0c70b652b7f275addd81f6d3e30f",
+    "source_sha256": "2afcb9f83caa30caccb0d6f3d496ba2b2c5c0c70b652b7f275addd81f6d3e30f"
+  },
+  "runs/operator_models/src/pdno/data/teacher_queries.py": {
+    "executed_sha256": "faf7ec46c4c8f1ae67515ae804d8d2f0b65ababcfe47f68587361058416fe707",
+    "source_sha256": "faf7ec46c4c8f1ae67515ae804d8d2f0b65ababcfe47f68587361058416fe707"
+  },
+  "runs/operator_models/src/pdno/evaluation/__init__.py": {
+    "executed_sha256": "b152083f34286dc4d011e2fccc116304e210cf0d209c0d01fb5530feaaf9a5ac",
+    "source_sha256": "b152083f34286dc4d011e2fccc116304e210cf0d209c0d01fb5530feaaf9a5ac"
+  },
+  "runs/operator_models/src/pdno/evaluation/batched_evaluation.py": {
+    "executed_sha256": "2a78d9f37e9bc34095c8731545d9a1e9986dd6f1ed8a368432428057b0915c23",
+    "source_sha256": "6583dd012de345c6d1bb484595c4d7f8bf7a4c31c1b30e8981ff2199ad1f2885"
+  },
+  "runs/operator_models/src/pdno/evaluation/closed_loop.py": {
+    "executed_sha256": "6402a37c0e07c1169a11472f6d0f4d1b0f9c0943868298b5a05287f3067e203d",
+    "source_sha256": "b12f72cb71c88a8bf82720b212e2ffe017ca833665128ae8680aad2bd72f78fd"
+  },
+  "runs/operator_models/src/pdno/models/__init__.py": {
+    "executed_sha256": "19549ac302eccc673b7c064b26f9950b86431e62756314278d2a6bb2168d0eab",
+    "source_sha256": "19549ac302eccc673b7c064b26f9950b86431e62756314278d2a6bb2168d0eab"
+  },
+  "runs/operator_models/src/pdno/models/encoders.py": {
+    "executed_sha256": "344824af7c50671daff77984d0c1e0736666c670962db2d4dbf58a0d9ac1424d",
+    "source_sha256": "344824af7c50671daff77984d0c1e0736666c670962db2d4dbf58a0d9ac1424d"
+  },
+  "runs/operator_models/src/pdno/models/fixed_grid_cache.py": {
+    "executed_sha256": "59376f3d4a51a03c30b3063c2e5f289ea09e66f6237b3da0115b1d55d3b148f4",
+    "source_sha256": "1904aff6d32d84d3b2cfdf680340fcbe1768231518ac74f104050a239da1dbae"
+  },
+  "runs/operator_models/src/pdno/models/operators.py": {
+    "executed_sha256": "4576ddf2c2ec49a56443022b12a842f83f0f36d7cfc03b08c08f9d5309aca603",
+    "source_sha256": "4576ddf2c2ec49a56443022b12a842f83f0f36d7cfc03b08c08f9d5309aca603"
+  },
+  "runs/operator_models/src/pdno/models/policies.py": {
+    "executed_sha256": "6c5cabb7c444fe7f246f805b26cefe8ca68b472d5f7e9f1545a13d7f79d96b23",
+    "source_sha256": "6c5cabb7c444fe7f246f805b26cefe8ca68b472d5f7e9f1545a13d7f79d96b23"
+  },
+  "runs/operator_models/src/pdno/physics/__init__.py": {
+    "executed_sha256": "475f4d687b2b34b0ffaf3633897092b4729eee08eca6f3329505a05340ac49f0",
+    "source_sha256": "475f4d687b2b34b0ffaf3633897092b4729eee08eca6f3329505a05340ac49f0"
+  },
+  "runs/operator_models/src/pdno/physics/burgers.py": {
+    "executed_sha256": "9497b122e7eb585bd12867adadfb55c6e8c36a29828a79f14717f457eb38e7b0",
+    "source_sha256": "9497b122e7eb585bd12867adadfb55c6e8c36a29828a79f14717f457eb38e7b0"
+  },
+  "runs/operator_models/src/pdno/physics/finite_volume.py": {
+    "executed_sha256": "48116795acecd9a3adfc7e1155670f7efb4c1fce8d2c27f0d6a8cd5a3dfad938",
+    "source_sha256": "48116795acecd9a3adfc7e1155670f7efb4c1fce8d2c27f0d6a8cd5a3dfad938"
+  },
+  "runs/operator_models/src/pdno/physics/heat.py": {
+    "executed_sha256": "0da5b5df6f811af43ecf54a4347f671945ccaa08a13f35d6adb260f4094e9a6c",
+    "source_sha256": "0da5b5df6f811af43ecf54a4347f671945ccaa08a13f35d6adb260f4094e9a6c"
+  },
+  "runs/operator_models/src/pdno/training/__init__.py": {
+    "executed_sha256": "56deb9c1ba1c77a92e41910b5475663f6a291093c592bd42d4c3a636d7f7dc7f",
+    "source_sha256": "56deb9c1ba1c77a92e41910b5475663f6a291093c592bd42d4c3a636d7f7dc7f"
+  },
+  "runs/operator_models/src/pdno/training/confirmatory.py": {
+    "executed_sha256": "8dddb65948e9cf698325720a74fda5d2496dfe3f6108b12c66973c55547bcd30",
+    "source_sha256": "8dddb65948e9cf698325720a74fda5d2496dfe3f6108b12c66973c55547bcd30"
+  },
+  "runs/operator_models/src/pdno/training/fit.py": {
+    "executed_sha256": "d090b9a9dfa21f69fdda3a6cb8c5f58bd8bde419e180a8c59a9662de7ab1eeb6",
+    "source_sha256": "d090b9a9dfa21f69fdda3a6cb8c5f58bd8bde419e180a8c59a9662de7ab1eeb6"
+  },
+  "runs/operator_models/src/pdno/training/losses.py": {
+    "executed_sha256": "36442d274d2e003abccfa81b89236ec7175ac09b3d9eb8da9beb5de5f16e2336",
+    "source_sha256": "36442d274d2e003abccfa81b89236ec7175ac09b3d9eb8da9beb5de5f16e2336"
+  }
+}

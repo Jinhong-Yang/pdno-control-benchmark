@@ -1,2 +1,0 @@
-"""PDNO JevLite research implementation."""
-

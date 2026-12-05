@@ -1,0 +1,548 @@
+{
+  "experiments/operator_benchmark/data/queries_v3/train/burgers/teacher_queries.npz": {
+    "sha256": "3e9b36fdce4ba64ab4aa399b47a1721233e13bd195010148a666873d97491e3d",
+    "original_sha256": "3e9b36fdce4ba64ab4aa399b47a1721233e13bd195010148a666873d97491e3d",
+    "bytes": 76504191,
+    "role": "burgers train",
+    "form": "Original bytes."
+  },
+  "experiments/operator_benchmark/data/queries_v3/validation/burgers/teacher_queries.npz": {
+    "sha256": "f564292172ba7f0bc7a28eb683447e79521a63013e9adefccc9e84758f32bf82",
+    "original_sha256": "f564292172ba7f0bc7a28eb683447e79521a63013e9adefccc9e84758f32bf82",
+    "bytes": 2512208,
+    "role": "burgers validation",
+    "form": "Original bytes."
+  },
+  "experiments/operator_benchmark/runs/confirmatory_v3_training/observer/burgers_seed7.pt": {
+    "sha256": "97ca9383dc949c600352e60c1782acb4f0113c2c7907f46779db2ab7c0a42895",
+    "original_sha256": "ed92701776328207b4044c4e60f1217004be37fe543642f9cb4aa3b7394af142",
+    "bytes": 682203,
+    "role": "burgers observer",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "b81448119c288af1700c4ac1b5ec8d4ae99d8c60cb52f22c141f6af811f310d4"
+  },
+  "runs/operator_models/data/positive_heat_queries/train/heat/teacher_queries.npz": {
+    "sha256": "378fbfc42f32616c7bba89a5ecf796ddaa9a3da413d7b1b137e2786f5601d1a0",
+    "original_sha256": "8bbd90d5c430a5b292b0b07e6cb515899ce169613ce5fd7da9fdce5063772dd4",
+    "bytes": 30434202,
+    "role": "heat train",
+    "form": "Original bytes."
+  },
+  "runs/operator_models/data/positive_heat_queries/validation/heat/teacher_queries.npz": {
+    "sha256": "ac1a76d32bf3cbd935bd7ba89f7422797979ff858f0a42653fac06c590b961ce",
+    "original_sha256": "0513bf395f550463ffa184277a791337cd308e8b2a097f0732f322d9d529880b",
+    "bytes": 2086017,
+    "role": "heat validation",
+    "form": "Original bytes."
+  },
+  "runs/operator_models/checkpoints/nonnegative_heat/observer/heat_seed7.pt": {
+    "sha256": "115b1fec38fc72b097b27ac7a86bb00f8e5fcf04bf8329c8267b3970ed140964",
+    "original_sha256": "3a4881daca641ccc0dac554d61289d47d970b6a7331dc2ccc88a6e6e3c4dc748",
+    "bytes": 680667,
+    "role": "heat observer",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "cc56cabb6488880fac4faa97f93c37b97bd9600fe422bc959624b626615a70ed"
+  },
+  "experiments/operator_benchmark/runs/confirmatory_v3_training/burgers/P_s11.pt": {
+    "sha256": "2ba3e5a192301a36817a260b3c8c7c6c7dfc4bfad866a665e7dcf3d3261164f2",
+    "original_sha256": "7b222060d53a024baef3515715a5877d67ebf369748cc1ac16d4be1002457a0c",
+    "bytes": 1338935,
+    "role": "Archived selected burgers P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "50e65022363284264dc5da4cca14935ccb1a370a5aed35077e3b6c2dceaceeff"
+  },
+  "experiments/operator_benchmark/runs/confirmatory_v3_training/burgers/P_s23.pt": {
+    "sha256": "7d6629e538bfada926de8a338340d5bf18f5b5acd5e182ac0606925e3cdab0df",
+    "original_sha256": "5e4edea83527e6d459825ec1bd578d224c78a4541204db72e3c530022aac91eb",
+    "bytes": 1338935,
+    "role": "Archived selected burgers P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "d966e5c125858c752225ed53ef40e6ede7ffd50b3b8b5865a66e34785a86216f"
+  },
+  "experiments/operator_benchmark/runs/confirmatory_v3_training/burgers/P_s37.pt": {
+    "sha256": "6a90150100ae60cd008578977e20079cbd542205cf685e8cde06549b020f1aba",
+    "original_sha256": "dcc4d82ec51e115c5c36049255f4862298374916ecc26da616f3574ab18d8fbb",
+    "bytes": 1338935,
+    "role": "Archived selected burgers P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "c095d81527c9f26a75d70b14381714d7e569dcd1a0860c5632541ef3e6bb33ba"
+  },
+  "experiments/operator_benchmark/runs/confirmatory_v3_training/burgers/B4_s11.pt": {
+    "sha256": "bbe726ccd606d42a3640e7e483366b836eaf30a8a0cc7b347de26689a4698a59",
+    "original_sha256": "ae65b087136663f66500d58fccad3cb7e7437ea5559c62675ebf39a334f0e20b",
+    "bytes": 1340919,
+    "role": "Archived selected burgers B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "c2813afc285488611c49544a8526f15b521a51750f4ea57ca1ba9745abc448d8"
+  },
+  "experiments/operator_benchmark/runs/confirmatory_v3_training/burgers/B4_s23.pt": {
+    "sha256": "da82d54fb04d606756348c15139dec055a6bf2a86be97ecece93578f291f652d",
+    "original_sha256": "c196d8bb83988455c23d19855448c9f0dab59f59b34c4d9de9c8340f9e5e77e5",
+    "bytes": 1340919,
+    "role": "Archived selected burgers B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "a547ff7b98a3b3c95e4acc0bcda4f51bd649ca17701a6b88e1bb99ba3c0a32ad"
+  },
+  "experiments/operator_benchmark/runs/confirmatory_v3_training/burgers/B4_s37.pt": {
+    "sha256": "2c3fae563329565a88fe3ff4b6c49f166ee7503a58d8c06f9f2c684ec05878bd",
+    "original_sha256": "7fb44fbefacd2f214fde3e47449f752aa7439faa62edde03372c9caf2f2fa972",
+    "bytes": 1340919,
+    "role": "Archived selected burgers B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "74dc8b66f5e89b96818fcb8d721bab814628fba559bf4af3d7b5f5443d439003"
+  },
+  "runs/operator_models/checkpoints/nonnegative_heat/P_s11.pt": {
+    "sha256": "e98afe38be1cace31e6b00792c046e2026cb8db0a5760a1ab049be00f46f43b0",
+    "original_sha256": "442090f3dac69036a029212ad64de5bae6ef6b01ac0745cf0a8a52ad68777626",
+    "bytes": 1336375,
+    "role": "Archived selected heat P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "90bd20a2240a4eed2d626ba5cbe4fd47db724a7f8763f86e073c37c61d203f98"
+  },
+  "runs/operator_models/checkpoints/nonnegative_heat/P_s23.pt": {
+    "sha256": "1d2004354576dccdcf1ce61404733ce110debdcfbf99907f1b48a7569cba441d",
+    "original_sha256": "5dd4372da1081eba71fc1a161b79cd055e18c5b6420da2d0d6d3f738f2a484dc",
+    "bytes": 1336375,
+    "role": "Archived selected heat P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "2e0806b140e689c6493f53599f6f16c19a851e5b8fbd6e520cf8f7f145b3dd73"
+  },
+  "runs/operator_models/checkpoints/nonnegative_heat/P_s37.pt": {
+    "sha256": "3dd8aebbc2652e38692b81499592e94d6fc5c2eae314ffbcb575dd9342863828",
+    "original_sha256": "4dd873fc99864dbde4fe4f5a0ee74e5b021101b8506d61bbc2f6a02f5b5f8066",
+    "bytes": 1336375,
+    "role": "Archived selected heat P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "d8cc51f0b7e584af683c3c3d7dfceb1b650210b7a47c6258f123c3f500f6478a"
+  },
+  "runs/operator_models/checkpoints/nonnegative_heat/B4_s11.pt": {
+    "sha256": "e33c27eb69eb2faed98dc127bf83c45fb8898394a082e5ef1a70f549aa553acc",
+    "original_sha256": "cdadcf6ba3fa0a34afa4575f8780eaba2eecfd501890cd8fc0d4fb90ea328b46",
+    "bytes": 1338359,
+    "role": "Archived selected heat B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "878b1e05f08dd7c6f948ec370e29f7cd189af60d906f3c8ede7d1fd69335024f"
+  },
+  "runs/operator_models/checkpoints/nonnegative_heat/B4_s23.pt": {
+    "sha256": "424abbe59fdd614f8c3e7169da4fd1e38c3d2510689ee4c5e24ec3f17ec4b192",
+    "original_sha256": "e0df5dca7e5aef6ef1fa22f20d6f9be6b6be97bb50feeee713405f8a18436a46",
+    "bytes": 1338359,
+    "role": "Archived selected heat B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "8261a6cbfa66a54b4030461b578433a946c4642ba0263ab06e8bb8212c1aa570"
+  },
+  "runs/operator_models/checkpoints/nonnegative_heat/B4_s37.pt": {
+    "sha256": "46329233ee8039a43a0666c349e9e7977583f74edbde04069135f4ed3cb6a43b",
+    "original_sha256": "b8735b61c205f1d187ee2ebde9bcbbf78e154ec6fffd6694a9464773f7a075d5",
+    "bytes": 1338359,
+    "role": "Archived selected heat B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "4251baec86d886b8d443d0255af75f44d7d3f94e958747177b792d7712a928dd"
+  },
+  "runs/controlled_evaluation/checkpoints/physics_weights/burgers_adaptive_s11.pt": {
+    "sha256": "feeaaf2208d654bfcbd3fb68cd5412e819a9fead488a4a3185bd3e41a1f5b341",
+    "original_sha256": "7fd90ab30402037399d7ac398dc3458c9c6a41377982578b3ad322ff99a3588a",
+    "bytes": 1338935,
+    "role": "Archived selected burgers P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "e911f75fe352a558ab6798b856e66991a84a9b9c2db1558380d673c986049bc0"
+  },
+  "runs/controlled_evaluation/checkpoints/physics_weights/burgers_adaptive_s23.pt": {
+    "sha256": "769632f1fc9902942a5f46c9438ab01d272fc1fc678a517aa78831c086b467e8",
+    "original_sha256": "fbe59ea0aa84ac1507566d8977a2dd85955cf558c979c9b8e7159ea4ea825da9",
+    "bytes": 1338935,
+    "role": "Archived selected burgers P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "071c7490ec5915d27f7cec1f14d362b7927e1c535cba992fe6b560cb2d2cc0b7"
+  },
+  "runs/controlled_evaluation/checkpoints/physics_weights/burgers_adaptive_s37.pt": {
+    "sha256": "2e4cda06a18c53a88e5001623c257e4586630f8a121f5b1906b74981b08bbc10",
+    "original_sha256": "b6ccf96a0ad2d1af8ea8b6f43c4597fb1ac064a369ffd19375c0cced3ff056c6",
+    "bytes": 1338935,
+    "role": "Archived selected burgers P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "6f347593fa00957a37b1db5b678f56a23bf001509e69d83477e2494b8eb73d1b"
+  },
+  "runs/controlled_evaluation/checkpoints/training_budgets/original_burgers_B4_s11_20000.pt": {
+    "sha256": "b0b6b1f55d9b5be2ddb3f84f8192a8a0d211dcd626e57ee5dff8ec5c8a5f15ec",
+    "original_sha256": "9c11695c59e68460d9adab74794ab7d569195a27404054ed859f6506e1d5a1a6",
+    "bytes": 1340919,
+    "role": "Archived selected burgers B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "32ab3d69cee44a1a297105548c1bef783c581cf4421cbd7c537a0aef6655b661"
+  },
+  "runs/controlled_evaluation/checkpoints/training_budgets/original_burgers_B4_s23_20000.pt": {
+    "sha256": "e45a7fabad180dd759c193417c93fb8399e7b9c29fbd6b57fd00ff7a3ec720a2",
+    "original_sha256": "4693844f0cf26b6038d3e168b100be10ff00a3d74e31d5032cce983fa4e08b56",
+    "bytes": 1340919,
+    "role": "Archived selected burgers B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "d7f74ab18418846b4f847edd7e663a665a30d10cd553e75e694ad74b49323da2"
+  },
+  "runs/controlled_evaluation/checkpoints/training_budgets/original_burgers_B4_s37_20000.pt": {
+    "sha256": "d88b284f7e114cc67b5366dbfb4b8b09be1e469599334a6451dbba705f2fb7dc",
+    "original_sha256": "509da398541f74e6d9cf8523f82a4351ae08ddc53d9643f5a3b1458d516fa439",
+    "bytes": 1340919,
+    "role": "Archived selected burgers B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "37107d799cb8bfa758f0d01bd235df88346dd4c0822d5dce2e3a03c7b65d575d"
+  },
+  "runs/controlled_evaluation/checkpoints/physics_weights/heat_adaptive_s11.pt": {
+    "sha256": "7f66f94a5b5c1ef3264a0fdc0000492777d76df9491d64555ff8f6251db9e37c",
+    "original_sha256": "0c68aa5e3e25b36735790763982e67add2b904a911762ec8b5be664d0d043334",
+    "bytes": 1336375,
+    "role": "Archived selected heat P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "084e0388336a6ada89ef117a3afdc3c588e6eacb01ba2348677f3b631f2eb5f3"
+  },
+  "runs/controlled_evaluation/checkpoints/physics_weights/heat_adaptive_s23.pt": {
+    "sha256": "64ed0a3c964dc817d140592c46fb9107e9cd4b38fbc6ed2e5a5824f63cbce8c3",
+    "original_sha256": "affbf451695f633f13183fb2e48873a3793983cef228fb074cd5302f4082a914",
+    "bytes": 1336375,
+    "role": "Archived selected heat P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "43af17cc9d1683e5b5ebb6587ca0115f9fa23bb4c0a32cc998cbbb3321293438"
+  },
+  "runs/controlled_evaluation/checkpoints/physics_weights/heat_adaptive_s37.pt": {
+    "sha256": "e8d0fb950177e412df165eb152c0e48148958004942fada3f52094ae790c5b9a",
+    "original_sha256": "6281f845e44294ab93c4ffeea84f06d74a181efa3b0a2409f5a11cfa1c5a9673",
+    "bytes": 1336375,
+    "role": "Archived selected heat P",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "d8f3899d3e00476ea0cb6d1d2f8dd85214d02fcd97655ac765fb537c5f4bf20f"
+  },
+  "runs/controlled_evaluation/checkpoints/training_budgets/original_NH_B4_s11_20000.pt": {
+    "sha256": "1166253de94a3653d25fa79da911a12b78d8ad61bfe6f72a091b4f6aaa6a1538",
+    "original_sha256": "cfc1945d0cf678ea03ef5c3ba9666b43ea9f0871707b0e2f5f99cfa9fe7643a0",
+    "bytes": 1338359,
+    "role": "Archived selected heat B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "cf5ddbbb7b545895b77a815d6f9ec9bf2fc2a181a82e151faadfd0f3e3027910"
+  },
+  "runs/controlled_evaluation/checkpoints/training_budgets/original_NH_B4_s23_20000.pt": {
+    "sha256": "20124288577e5184183824f9f0554a933efd0486060c332ff6be44e3182eb172",
+    "original_sha256": "b15b53212a73148dad51a68775ecebb01745d2d2be384a4e1a4153bd11bb9a47",
+    "bytes": 1338359,
+    "role": "Archived selected heat B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "a5a5deabaff83365d75f1ff143dfddd3b9791b483eeac457f4605990787a1b76"
+  },
+  "runs/controlled_evaluation/checkpoints/training_budgets/original_NH_B4_s37_20000.pt": {
+    "sha256": "d12814fc47938ed81529139848f310a169d745b6c5e8290ed57fa8f569ab9ae6",
+    "original_sha256": "6cee1d5114399177ba9a04e727b8f11a847b9deae00a0215ad5e20268019c344",
+    "bytes": 1338359,
+    "role": "Archived selected heat B4",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "15177d7bf7399533648a437b92e313d9498a3bd71775b667fb949b4be4fb731f"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_B4_11_normalized_None/model.pt": {
+    "sha256": "0c13dfb7a9a56ca1ace2a5afce9b51a98f5cf2ca7d2b0d2c6713daebaba07087",
+    "original_sha256": "44b7198e4414bcc25c50acef8d7c6fe8ea968727f48abfa14cea8c7ea9a83659",
+    "bytes": 1340983,
+    "role": "Matched burgers fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "c3ce47877bcd2a0a46c8a5eff0a59dff709e48c7682d15f8b10d9c3b9939a0c4"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_B4_23_normalized_None/model.pt": {
+    "sha256": "ed01d54c13e69bff023f2db48476bb5afb9695fb0b2afc11026202d180f83061",
+    "original_sha256": "19389454dd23ede338524491cf21ba8e5b3fc4a6571b338a4c56b313a3a75917",
+    "bytes": 1340983,
+    "role": "Matched burgers fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "221e3ccc9b269b8eed2feb846f4dc52eb42a443be3d9762a7a018f95d0a4879f"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_B4_37_normalized_None/model.pt": {
+    "sha256": "ae02c4d8096e7cc16542b24d80d2610aec59be15d8bf8813a8f60f03efbd3dd7",
+    "original_sha256": "431cdc850f000e9c94137002af0ef6553e1be9ee690e7bad8cc26040ea9cba44",
+    "bytes": 1340983,
+    "role": "Matched burgers fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "e8987bbb68621ca7e663f3e4a1c5234fb8b21d0aa69c3256f8f86d7e4fbd8b17"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_11_normalized_None/model.pt": {
+    "sha256": "7598a75ef1591d802796e2ce39b031d1077a59b700c3c6b3cb8efda2b97d367b",
+    "original_sha256": "ae5eac975fd4ca694ea5245182581241ce1a6f4699027708428372a9a4bb9c30",
+    "bytes": 1338935,
+    "role": "Matched burgers fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "4c915d5465a7667f48d61cff8dbac273fa607820341ea1b62d33c596dd4888e2"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_11_residual_0.3/model.pt": {
+    "sha256": "a6c6e513f208fd07ead0383352b2f58730b468446ad28cc47eb988e25973eb36",
+    "original_sha256": "70f525f0b744903416aa58225c8266e98bab33ace0cd7ce767fcf12d58d850c0",
+    "bytes": 1338935,
+    "role": "Matched burgers fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "ae96705615b62d3dbd549229d317f2481066d093e7ac1ef6d09a277b82f4c2d6"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_11_residual_0.3/model.gradients.npz": {
+    "sha256": "98c8681aba6e7175f7d67005fec22863098b6b01e5dd67a5ccce102cd0d3324b",
+    "original_sha256": "98c8681aba6e7175f7d67005fec22863098b6b01e5dd67a5ccce102cd0d3324b",
+    "bytes": 165961,
+    "role": "Per-update physical-to-data gradient record",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_11_residual_1.0/model.pt": {
+    "sha256": "e38751f16d68e457b4c68291069d924edc8378b5e37053391ab3bf04e6c4506c",
+    "original_sha256": "165bfb6ff9165e1c2ef1366a737f681d78040b5d13cfe03fb221bdb2872af3a9",
+    "bytes": 1338935,
+    "role": "Matched burgers fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "46bce707f19402488279f45d6aa3f48e05293f49ab892169e9e7758e3795e42a"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_11_residual_1.0/model.gradients.npz": {
+    "sha256": "64f846d00c2ffa9a86b1d6a65b08347803f6ddcac03db06a80d3f266b81b92b5",
+    "original_sha256": "64f846d00c2ffa9a86b1d6a65b08347803f6ddcac03db06a80d3f266b81b92b5",
+    "bytes": 241752,
+    "role": "Per-update physical-to-data gradient record",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_23_normalized_None/model.pt": {
+    "sha256": "715f54d8b77c9f6a8589f100fd372b03fed1c2deb6c80a35d647bfe02e621649",
+    "original_sha256": "b7291d67961a1d9198917cfe936ae9ab5f26562e228beb9906cd1fd2c3eedbc9",
+    "bytes": 1338935,
+    "role": "Matched burgers fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "e08e754935671fac2c72b2d25aecba5b999ee2cb01ec51a7b0d2ab5d8f0f119d"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_23_residual_0.3/model.pt": {
+    "sha256": "3c5b230dda02527282e6621962f7ab861f5c57ac9d91243fcda372f8de36a534",
+    "original_sha256": "e3f1b21cecaff3eaaf78723ba1ef428c161b7fc99a1edac114112458b2da4ce0",
+    "bytes": 1338935,
+    "role": "Matched burgers fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "b0c92ca6d405583a39f4c72ca40699d0af6929544408faa80bad6fd0d2bfef6b"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_23_residual_0.3/model.gradients.npz": {
+    "sha256": "c04dcd1fca14fb335ace36993a6eaca1403e60c30662734b99b795e393dd8fc6",
+    "original_sha256": "c04dcd1fca14fb335ace36993a6eaca1403e60c30662734b99b795e393dd8fc6",
+    "bytes": 248692,
+    "role": "Per-update physical-to-data gradient record",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_37_normalized_None/model.pt": {
+    "sha256": "c8da0402dba60dd94a0620cfcefb087fde27baf8940943a38fa06e7127fadfd2",
+    "original_sha256": "2e83012e7dcf2747525e1d6c9b8067801a319d7c0b58ed69470c514039add514",
+    "bytes": 1338935,
+    "role": "Matched burgers fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "f68a1f15f3545c0484606925f12e1a132d1f841444f8977b515624536ed8c326"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_37_residual_0.3/model.pt": {
+    "sha256": "9ab7c98825538608b19c4938724b5e7a3a80023e7e675e558e92fe1cbbb1ba90",
+    "original_sha256": "60fde7c661fa3cd77c2af70f46815b4de80dbcb79f3c9097d4f4fb79d8d328f6",
+    "bytes": 1338935,
+    "role": "Matched burgers fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "6ef8b37ccbd4230d39d3c161caaf8732da957de2d905a9e9f0dd1f9b5a3d23c3"
+  },
+  "runs/horizon_and_estimation/results/fits/burgers_P_37_residual_0.3/model.gradients.npz": {
+    "sha256": "230d87a319541fd69f345301c59c6e8c224c97efedc49b31e9d6bb64354915b0",
+    "original_sha256": "230d87a319541fd69f345301c59c6e8c224c97efedc49b31e9d6bb64354915b0",
+    "bytes": 241244,
+    "role": "Per-update physical-to-data gradient record",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/results/fits/heat_B4_11_normalized_None/model.pt": {
+    "sha256": "55e261646b9e0dbc756b1286921bc138853e166aad5a9cdf7255ad8d344093ca",
+    "original_sha256": "c0749a682629ff81017f21b950734e53522bd152941c21fd644d620d59d15c44",
+    "bytes": 1338423,
+    "role": "Matched heat fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "e394203a13d6432d8aead8afbe8af0c1519e3af2eedda9590973d1d5e00699df"
+  },
+  "runs/horizon_and_estimation/results/fits/heat_B4_23_normalized_None/model.pt": {
+    "sha256": "9a0fefdcfdf8840d48f03035aa39c12fd80fe4af400529d2db4816dbe6860688",
+    "original_sha256": "97b7b4d303049eaf4735dc19b4962f4d722e5614a225e48972e5afcec92ce3bf",
+    "bytes": 1338423,
+    "role": "Matched heat fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "821c75208252b48ed5912ab9fd2f5f7e429ad0e062de130388c6d44552f54add"
+  },
+  "runs/horizon_and_estimation/results/fits/heat_B4_37_normalized_None/model.pt": {
+    "sha256": "41f120467ffb02393ddb1a3ee4110de620fa0a1cd7936d56b47cf553cf6d5b2c",
+    "original_sha256": "83feefda944caa12ed455ae3a707c38add7d935a2cc0b0e9f739e7c6f8c96b41",
+    "bytes": 1338423,
+    "role": "Matched heat fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "f4b840b657ad18c58bdce502e877b5c5728ae83b5037b10c894bdaeab5212297"
+  },
+  "runs/horizon_and_estimation/results/fits/heat_P_11_normalized_None/model.pt": {
+    "sha256": "061488551bc5443a1593f418989f2c26b492996c69f4f8882219b2c158772474",
+    "original_sha256": "324f653687321ac38114f22a00affe3cb6604bf5ef9474db0cdf8f7011c4cbf3",
+    "bytes": 1336375,
+    "role": "Matched heat fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "b4dee83ff899b6b7987492b9ebfcb883c90423b55e62cec5adb3a7481869e326"
+  },
+  "runs/horizon_and_estimation/results/fits/heat_P_23_normalized_None/model.pt": {
+    "sha256": "912fedc3b34de6a2d994f06c5566db34f8eeeea823171270e23f8e7741450b23",
+    "original_sha256": "7212fdd930e5469002ef076abcecc592916720ce6bb515478cd94d87e213b7d4",
+    "bytes": 1336375,
+    "role": "Matched heat fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "29d8a2837e01194b43fe58b01cd96474b41baa702b87621d47e351bb2100ecde"
+  },
+  "runs/horizon_and_estimation/results/fits/heat_P_37_normalized_None/model.pt": {
+    "sha256": "7a3f289adcf955f928ac5d7752a364bdbfaaaafafb3f674342a952023ede8cfb",
+    "original_sha256": "94eecfc6e92bda9fb287cad1f91a1b2d6f138cdc10546d56a47fa4839af46fe1",
+    "bytes": 1336375,
+    "role": "Matched heat fit",
+    "form": "Tensor-identical model with scientific scalar metadata.",
+    "tensor_state_sha256": "a8a6572f2d54d3f061a48f55026c288abbd120bc0973c9b9dd0a28be1312e1d9"
+  },
+  "runs/controlled_evaluation/data/heldout_inputs/burgers_locked_nominal.npz": {
+    "sha256": "213c2f209cab89ba69d05a1129b7d9c385bfae355457abc70e254e199565db5a",
+    "original_sha256": "213c2f209cab89ba69d05a1129b7d9c385bfae355457abc70e254e199565db5a",
+    "bytes": 253744,
+    "role": "Fixed held-out burgers inputs",
+    "form": "Original bytes."
+  },
+  "runs/controlled_evaluation/data/heldout_inputs/burgers_locked_coefficient_ood.npz": {
+    "sha256": "951e9e09d864ee215a1f5401a44516d4dbae1be9fc7e189da045d7f5cad13b54",
+    "original_sha256": "951e9e09d864ee215a1f5401a44516d4dbae1be9fc7e189da045d7f5cad13b54",
+    "bytes": 128235,
+    "role": "Fixed held-out burgers inputs",
+    "form": "Original bytes."
+  },
+  "runs/controlled_evaluation/data/heldout_inputs/burgers_locked_delay_dropout.npz": {
+    "sha256": "1dd683213cd9a803a0578b515c91633f2e1ec57870965d6af55ec51d31cc645a",
+    "original_sha256": "1dd683213cd9a803a0578b515c91633f2e1ec57870965d6af55ec51d31cc645a",
+    "bytes": 128142,
+    "role": "Fixed held-out burgers inputs",
+    "form": "Original bytes."
+  },
+  "runs/controlled_evaluation/data/heldout_inputs/heat_locked_nominal.npz": {
+    "sha256": "abe5acd24bde1b82d2ee5f4ef3c33ecbfb2757f7832aa436238f88903402d393",
+    "original_sha256": "abe5acd24bde1b82d2ee5f4ef3c33ecbfb2757f7832aa436238f88903402d393",
+    "bytes": 720391,
+    "role": "Fixed held-out heat inputs",
+    "form": "Original bytes."
+  },
+  "runs/controlled_evaluation/data/heldout_inputs/heat_locked_coefficient_ood.npz": {
+    "sha256": "d2dac78a08a689d79d028a679de54a8a3db82f2e92e16aca2fea9168221f907b",
+    "original_sha256": "d2dac78a08a689d79d028a679de54a8a3db82f2e92e16aca2fea9168221f907b",
+    "bytes": 361848,
+    "role": "Fixed held-out heat inputs",
+    "form": "Original bytes."
+  },
+  "runs/controlled_evaluation/data/heldout_inputs/heat_locked_delay_dropout.npz": {
+    "sha256": "cd746ac1572b5c1bd1a78a57a508929c6b4e59cb614459f65cd8d54f5f2ffac1",
+    "original_sha256": "cd746ac1572b5c1bd1a78a57a508929c6b4e59cb614459f65cd8d54f5f2ffac1",
+    "bytes": 361830,
+    "role": "Fixed held-out heat inputs",
+    "form": "Original bytes."
+  },
+  "experiments/operator_benchmark/data/locked_v3/locked_nominal/burgers/trajectories.npz": {
+    "sha256": "166da7790d06d962618008a4a4682197dac8c0a042a0a90758a23307d75d0b8e",
+    "original_sha256": "3593372427758053bbf13ced3d7f4957409ba230f2fb9b89867ef24843c34e0c",
+    "bytes": 374208,
+    "role": "burgers development initial fields and exogenous inputs",
+    "form": "First field and exogenous episode inputs."
+  },
+  "runs/controlled_evaluation/results/factorial_records/burgers/B0_archived.npz": {
+    "sha256": "24b193bf39149d70d7976e91c0d5abd1d517eb7dcb1bf444965666086eb1e925",
+    "original_sha256": "24b193bf39149d70d7976e91c0d5abd1d517eb7dcb1bf444965666086eb1e925",
+    "bytes": 204082,
+    "role": "burgers development feedback denominator",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/results/estimators/burgers_frozen.json": {
+    "sha256": "b4361fe626d31a9ad80838fce1ddd8c33f1083a652b525fce3dd4b911bbfd2d3",
+    "original_sha256": "b4361fe626d31a9ad80838fce1ddd8c33f1083a652b525fce3dd4b911bbfd2d3",
+    "bytes": 7451,
+    "role": "burgers selected estimator",
+    "form": "Original bytes."
+  },
+  "runs/operator_models/data/positive_heat/locked_nominal/heat/trajectories.npz": {
+    "sha256": "732ef49f5d7cc7304931c464b7225ff5b705d468a1ffe161c00ae6ba9993a20f",
+    "original_sha256": "7efc65cc3dcfbaf0516a99b482482233fad6bc9d1555f1810584184e9fb8c08d",
+    "bytes": 1079073,
+    "role": "heat development initial fields and exogenous inputs",
+    "form": "First field and exogenous episode inputs."
+  },
+  "runs/controlled_evaluation/results/factorial_records/heat/B0_archived.npz": {
+    "sha256": "826d2026c3b159534c1f3e6fa2c332f48a52a33d26e94d6e5339a9ab611857dc",
+    "original_sha256": "e28d60146de259b97adae39837181401c9192f1d6fa8c0edc549d4ae4669a60f",
+    "bytes": 169583,
+    "role": "heat development feedback denominator",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/results/estimators/heat_frozen.json": {
+    "sha256": "c892c8586dadd3b01933b2bc3577480684d049e2ad58d659c44228516fda0d3c",
+    "original_sha256": "dc07cf26f05aeccb3857ef863e07586bc4834750dbc94ab456c26ac8813e98a6",
+    "bytes": 6094,
+    "role": "heat selected estimator",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/inputs/shift_initials.npz": {
+    "sha256": "78103d7915c0c8d132a12c93699497c3de904ae307348b6a8de2c4d0bfb07ae4",
+    "original_sha256": "78103d7915c0c8d132a12c93699497c3de904ae307348b6a8de2c4d0bfb07ae4",
+    "bytes": 124605,
+    "role": "Low-viscosity selection covariates and initial fields",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/data/fixed_requests/index.json": {
+    "sha256": "3830f743b53a0b417cf80c44f0096f8f7ee056ae7a6907207939bfd12f895f43",
+    "original_sha256": "b8746774454674c07fc2390f41bea8cf3f477a6d281be2c935dd2c1568e1c75b",
+    "bytes": 1200,
+    "role": "Fixed timing observation index",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/data/fixed_requests/burgers.npz": {
+    "sha256": "0f336ab9ff28e8c328b8db9626b55cec62f2fdc9db18054cfa2b32d5567f12af",
+    "original_sha256": "0f336ab9ff28e8c328b8db9626b55cec62f2fdc9db18054cfa2b32d5567f12af",
+    "bytes": 1133145,
+    "role": "burgers fixed timing observations",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/data/fixed_requests/heat.npz": {
+    "sha256": "d866f2d4b968fd0c63112bc0c0ab50057db0d6327bc1360098aad2207be64801",
+    "original_sha256": "6463cc4e3f040db4cf97086f4cdb6eec4e16013466d4af2a53939a9b23102fb7",
+    "bytes": 1230328,
+    "role": "heat fixed timing observations",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/data/confirmation/burgers_locked_nominal.npz": {
+    "sha256": "912dc63addd431f5cd583ad8ca524a251dc9dd2585acde532977eff91cab74af",
+    "original_sha256": "912dc63addd431f5cd583ad8ca524a251dc9dd2585acde532977eff91cab74af",
+    "bytes": 254170,
+    "role": "Fixed independent burgers inputs",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/data/confirmation/burgers_locked_coefficient_ood.npz": {
+    "sha256": "be88832c42448c6f5be0c26043d1701c72bfb81534b7e0296844b8a253d1c7f1",
+    "original_sha256": "be88832c42448c6f5be0c26043d1701c72bfb81534b7e0296844b8a253d1c7f1",
+    "bytes": 128179,
+    "role": "Fixed independent burgers inputs",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/data/confirmation/burgers_locked_delay_dropout.npz": {
+    "sha256": "2b0e9d34b29d714d396af47f293d1f91b5c9ead778cf2347f08a488d353760c9",
+    "original_sha256": "2b0e9d34b29d714d396af47f293d1f91b5c9ead778cf2347f08a488d353760c9",
+    "bytes": 128173,
+    "role": "Fixed independent burgers inputs",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/data/confirmation/heat_locked_nominal.npz": {
+    "sha256": "f140abde1906e31fea71e6f1f0b708b0da72ec6d81a54f24c4c8cc9e4010ae49",
+    "original_sha256": "f140abde1906e31fea71e6f1f0b708b0da72ec6d81a54f24c4c8cc9e4010ae49",
+    "bytes": 720272,
+    "role": "Fixed independent heat inputs",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/data/confirmation/heat_locked_coefficient_ood.npz": {
+    "sha256": "f2e7b027fe876abbbf6e9fa3293ec261754aa84eb8cfce109e19a9ed1d7c3a41",
+    "original_sha256": "f2e7b027fe876abbbf6e9fa3293ec261754aa84eb8cfce109e19a9ed1d7c3a41",
+    "bytes": 361842,
+    "role": "Fixed independent heat inputs",
+    "form": "Original bytes."
+  },
+  "runs/horizon_and_estimation/data/confirmation/heat_locked_delay_dropout.npz": {
+    "sha256": "0a003b53dc94b61d175e28966c0191f4d9362c79d5000a2ced35fd84e23ff188",
+    "original_sha256": "0a003b53dc94b61d175e28966c0191f4d9362c79d5000a2ced35fd84e23ff188",
+    "bytes": 361745,
+    "role": "Fixed independent heat inputs",
+    "form": "Original bytes."
+  }
+}

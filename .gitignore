@@ -1,11 +1,3 @@
 __pycache__/
-*.py[cod]
 .pytest_cache/
 .venv/
-*.egg-info/
-*.npz
-*.pt
-*.pth
-*.aux
-*.log
-*.out

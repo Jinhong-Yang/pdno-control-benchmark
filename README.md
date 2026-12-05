@@ -1,5 +1,13 @@
 # PDNO Control Benchmark — version 1.2.0
 
+[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24841467-blue)](https://doi.org/10.5281/zenodo.24841467) [All versions on Zenodo](https://doi.org/10.5281/zenodo.23083471)
+
+## Current software release
+
+[PDNO Control Benchmark v1.4.0](https://github.com/Jinhong-Yang/pdno-control-benchmark/releases/tag/v1.4.0) provides the diagnostic experiments, fixed synthetic inputs, selected checkpoints and compact numerical records. The release assets contain the complete reproduction package and its SHA-256 checksum. The [versioned Zenodo record](https://doi.org/10.5281/zenodo.24841467) contains the same files. The [tagged source](https://github.com/Jinhong-Yang/pdno-control-benchmark/tree/v1.4.0) provides the code accompanying these assets.
+
+## Earlier software and results
+
 Code and recorded evidence accompanying **Candidate Design, Not Predictor Accuracy, Limits Neural-Operator Control in a PDE Benchmark**, by **Hyojin Park and Jinhong Yang**. The manuscript is a submission draft, not an accepted publication.
 
 This version preserves the v1.1.0 source and evidence lineage and adds follow-up control experiments and saved-array analyses for candidate design (X1), instrumented timing stages and latency distributions (X2), and observer/operator error diagnostics with a saved CUDA gate replay (X3). These results do not constitute a new independent test or fresh training campaign.
